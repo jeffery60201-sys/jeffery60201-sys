@@ -1,28 +1,28 @@
-[![Trade and manufacturing · Product development and workflow automation](https://raw.githubusercontent.com/jeffery60201-sys/hovlem-agent-os/main/art/profile.svg)](https://github.com/jeffery60201-sys/hovlem-agent-os)
+[![Trade and manufacturing · Product development and workflow automation](https://raw.githubusercontent.com/jeffery60201-sys/hovlem-agent-os/main/art/profile.svg)](https://jeffery60201-sys.github.io/hovlem-agent-os/demo/)
 
 # I build tools for trade and manufacturing teams
 
-I worked on seasonal products for the U.S. market, coordinating samples, revisions and quotes with suppliers. **When a buyer changes a spec, which quotes and delivery dates can we still use?**
+I worked on seasonal products for the U.S. market, coordinating samples, revisions and quotes with suppliers. I build tools to help people catch errors before they commit to a price or release an order.
 
-我做過美國線季節性商品開發，現在把跟工廠核價、追樣和接單時遇到的問題，做成可以親手操作的工具。
+我做過美國線季節性商品開發，現在把跟工廠核價、追樣和接單時遇到的問題，做成能直接操作的工具。
 
-**[Try the factory cases · 工業案例](https://jeffery60201-sys.github.io/hovlem-agent-os/industrial/)**　·　[Try a buyer revision · 客戶改規格](https://jeffery60201-sys.github.io/hovlem-agent-os/case/)　·　[中文作品說明](https://github.com/jeffery60201-sys/hovlem-agent-os/blob/main/README.zh-TW.md)
+## [Try PO-782 · 總數都是 500 件，為什麼不能接單？ ↗](https://jeffery60201-sys.github.io/hovlem-agent-os/demo/)
 
-## Start with a decision
+Two parts are mixed up. The quantity still adds up to 500, but the draft costs $6 more. Fix the order, switch reviewers and send it to a simulated ERP twice. Does stock change twice?
 
-| Project | Try this |
+**[免安裝體驗](https://jeffery60201-sys.github.io/hovlem-agent-os/demo/)**　·　[驗收方式與測試情境](https://github.com/jeffery60201-sys/hovlem-agent-os/tree/main/demo)　·　[中文作品說明](https://github.com/jeffery60201-sys/hovlem-agent-os/blob/main/README.zh-TW.md)
+
+## More decisions to try
+
+| Interactive case | What to check |
 | --- | --- |
-| [Manufacturing checks · 製造現場](https://github.com/jeffery60201-sys/hovlem-agent-os/tree/main/industrial) | Change a hole tolerance. See why 12.05 mm passes and 12.0501 mm triggers a review. |
-| [Quote revision · 外貿報價](https://github.com/jeffery60201-sys/hovlem-agent-os/tree/main/case) | A buyer wants two LEDs instead of one on 1,200 lanterns. Find the cheapest quote that still fits the new spec and deadline. |
-| [HOVLEM Workbench · 訂單工作台](https://github.com/jeffery60201-sys/hovlem-agent-os/tree/main/workbench) | Read a PDF, trace an SOP back to its source, estimate a price and hand the order to a second reviewer before a simulated ERP updates inventory. |
-| [Plush Lab · 動態絨毛開發](https://github.com/jeffery60201-sys/hovlem-plush-lab) | Explore how an animated plush concept translates into a product discussion with a factory. |
+| [Drawing revision · 工程改版](https://jeffery60201-sys.github.io/hovlem-agent-os/industrial/#1-2) | A hole gets wider and the tolerance tightens. Can sourcing reuse the last price? |
+| [Inspection · 尺寸品檢](https://jeffery60201-sys.github.io/hovlem-agent-os/industrial/#2-2) | Enter 12.05 mm, then 12.0501 mm. See why rounding before inspection matters. |
+| [Revised RFQ · 外貿報價](https://jeffery60201-sys.github.io/hovlem-agent-os/case/#3-3) | A buyer changes the LED count on 1,200 lanterns. Compare [one revised quote](https://jeffery60201-sys.github.io/hovlem-agent-os/case/#3-3) with [all three](https://jeffery60201-sys.github.io/hovlem-agent-os/case/#4-3) at the same deadline. |
+| [Plush Lab · 動態絨毛開發](https://github.com/jeffery60201-sys/hovlem-plush-lab) | Explore how a plush concept translates into a product discussion with a factory. |
 
-## Run the workbench locally
+## Local workbench
 
-[Download the project](https://github.com/jeffery60201-sys/hovlem-agent-os/archive/refs/heads/main.zip) · [Walk through PO-782](https://github.com/jeffery60201-sys/hovlem-agent-os/blob/main/workbench/README.md) · [Read the integration tests](https://github.com/jeffery60201-sys/hovlem-agent-os/blob/main/workbench/server.test.js)
+[Source and setup](https://github.com/jeffery60201-sys/hovlem-agent-os/tree/main/workbench) · [Sample PDF](https://github.com/jeffery60201-sys/hovlem-agent-os/blob/main/workbench/ocr/sample-po.pdf) · [Integration tests](https://github.com/jeffery60201-sys/hovlem-agent-os/blob/main/workbench/server.test.js) · [Download ZIP](https://github.com/jeffery60201-sys/hovlem-agent-os/archive/refs/heads/main.zip)
 
-Use Node.js 24 or later. The sample workflow runs locally with fictional orders and no paid API. The browser demos and the workbench use Traditional Chinese.
-
-```sh
-node workbench/server.js
-```
+The browser walkthroughs use fictional records and simulated roles in Traditional Chinese. The local edition adds PDF recognition, separate users, SQLite and an HTTP ERP simulator. The sample workflow requires Node.js 24 or later and no paid API.
