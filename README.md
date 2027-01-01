@@ -18,15 +18,16 @@ I defined the business rules and acceptance scenarios from my trade experience. 
 
 <br clear="right">
 
-## One order, three decisions · 1,200 盞提燈的三個判斷
+## One order, four decisions · 1,200 盞提燈的四個判斷
 
 | Try a case | What would you check? |
 | --- | --- |
 | [01 · Buyer email / 來信判讀](https://jeffery60201-sys.github.io/hovlem-trade-skills/lab/) | “If the store test passes” changes the request. Choose an action, then [inspect the AI miss](https://github.com/jeffery60201-sys/hovlem-trade-skills/tree/main/lab). 先判讀，再看 AI 和舊規則各自漏了什麼。 |
-| [02 · Quote review / 報價覆核](https://jeffery60201-sys.github.io/hovlem-agent-os/studio/#review) | Once two LEDs are confirmed, which quotes still qualify? 切換「收到第一家 B 版」和「收到全部 B 版」，比較交期與到倉成本。 |
-| [03 · Split receipts / 分批收貨](https://jeffery60201-sys.github.io/hovlem-agent-os/receipts/) | The warehouse records 688 and 500 units, then retries the second receipt. 重送後仍缺 12 件。多補 1 件時，英文草稿會怎麼變？ |
+| [02 · Quote intake / 讀取報價](https://jeffery60201-sys.github.io/hovlem-agent-os/quote-lab/) | A factory quotes 35 days. Will the order reach the warehouse in 45? 查出運輸條文，再試一美分的差額。[OCR · RAG · MCP](https://github.com/jeffery60201-sys/hovlem-agent-os/tree/main/quote-lab) |
+| [03 · Quote review / 報價覆核](https://jeffery60201-sys.github.io/hovlem-agent-os/studio/#review) | Once two LEDs are confirmed, which quotes still qualify? 切換「收到第一家 B 版」和「收到全部 B 版」，比較交期與到倉成本。 |
+| [04 · Split receipts / 分批收貨](https://jeffery60201-sys.github.io/hovlem-agent-os/receipts/) | The warehouse records 688 and 500 units, then retries the second receipt. 重送後仍缺 12 件。多補 1 件時，英文草稿會怎麼變？ |
 
-Each demo starts independently with fictional data. 三個案例可單獨操作，資料不會跨頁傳送。
+Each demo starts independently with fictional data. 四個案例可單獨操作，資料不會跨頁傳送。
 
 ### More cases by role · 依職能探索
 
