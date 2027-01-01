@@ -18,11 +18,15 @@ I defined the business rules and acceptance scenarios from my trade experience. 
 
 <br clear="right">
 
-## Which quote can you still use?
+## One order, three decisions · 1,200 盞提燈的三個判斷
 
-A fictional buyer wants two LEDs in each of 1,200 lanterns. One factory has replied. Two older prices are still visible. [Compare the revisions](https://jeffery60201-sys.github.io/hovlem-agent-os/studio/#review) and see which offers count before you approve a purchase order.
+| Try a case | What would you check? |
+| --- | --- |
+| [01 · Buyer email / 來信判讀](https://jeffery60201-sys.github.io/hovlem-trade-skills/lab/) | “If the store test passes” changes the request. Choose an action, then [inspect the AI miss](https://github.com/jeffery60201-sys/hovlem-trade-skills/tree/main/lab). 先判讀，再看 AI 和舊規則各自漏了什麼。 |
+| [02 · Quote review / 報價覆核](https://jeffery60201-sys.github.io/hovlem-agent-os/studio/#review) | Once two LEDs are confirmed, which quotes still qualify? 切換「收到第一家 B 版」和「收到全部 B 版」，比較交期與到倉成本。 |
+| [03 · Split receipts / 分批收貨](https://jeffery60201-sys.github.io/hovlem-agent-os/receipts/) | The warehouse records 688 and 500 units, then retries the second receipt. 重送後仍缺 12 件。多補 1 件時，英文草稿會怎麼變？ |
 
-買手將單燈改為雙燈，最便宜的舊價還能用嗎？先選「收到第一家 B 版」，再選「收到全部 B 版」，比較交期、最低訂購量與到倉成本。
+Each demo starts independently with fictional data. 三個案例可單獨操作，資料不會跨頁傳送。
 
 ### More cases by role · 依職能探索
 
