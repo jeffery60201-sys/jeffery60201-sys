@@ -20,7 +20,7 @@ I worked with U.S. buyers and factories on seasonal products, from the first bri
 
 | Explore by role | Try a decision | Source |
 | --- | --- | --- |
-| Factory visits · 工廠訪查 | [Review a flagged photo](https://jeffery60201-sys.github.io/hovlem-agent-os/visit/?lang=en&tool=photo) · [中文試用](https://jeffery60201-sys.github.io/hovlem-agent-os/visit/) · [主管週報](https://jeffery60201-sys.github.io/hovlem-agent-os/visit/?tool=week) | [Local AI & tests](https://github.com/jeffery60201-sys/hovlem-agent-os/tree/main/visit) |
+| Factory visits · 工廠訪查 | [July 5 or July 9?](https://jeffery60201-sys.github.io/hovlem-agent-os/visit/?lang=en&tool=promise) · [交期判讀](https://jeffery60201-sys.github.io/hovlem-agent-os/visit/?tool=promise) · [照片比對](https://jeffery60201-sys.github.io/hovlem-agent-os/visit/?tool=photo) · [主管週報](https://jeffery60201-sys.github.io/hovlem-agent-os/visit/?tool=week) | [Speech & image tests](https://github.com/jeffery60201-sys/hovlem-agent-os/blob/main/visit/PILOT.md) · [Source](https://github.com/jeffery60201-sys/hovlem-agent-os/tree/main/visit) |
 | International sales · 海外業務 | [Screen a distributor and review an English pitch](https://jeffery60201-sys.github.io/hovlem-agent-os/studio/#sales) | [Agent OS](https://github.com/jeffery60201-sys/hovlem-agent-os) |
 | Applied AI · AI 導入 | [Compare two buyer emails and investigate a missed condition](https://jeffery60201-sys.github.io/hovlem-trade-skills/) | [Trade Skills](https://github.com/jeffery60201-sys/hovlem-trade-skills) |
 | Product development · 商品開發 | [Check a plush mechanism for cost and fit](https://jeffery60201-sys.github.io/hovlem-plush-lab/?v=301#factory) | [Plush Lab](https://github.com/jeffery60201-sys/hovlem-plush-lab) |
