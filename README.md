@@ -9,7 +9,7 @@ I worked on seasonal merchandise for the U.S. market, turning buyer briefs into 
 
 我做過美國線商品開發，也在澳洲進口商參與倉儲與調度。我把這些交接經驗做成可以親手操作的案例，從買手選款一路追到採購、驗貨與交付。
 
-[**Open the lantern studio / 提燈實作**](https://jeffery60201-sys.github.io/hovlem-agent-os/studio/)　 ·　 [測試與限制](https://github.com/jeffery60201-sys/hovlem-agent-os/blob/main/VERIFICATION.md)
+[**Try 5 Trade Skills / 外貿實作**](https://jeffery60201-sys.github.io/hovlem-trade-skills/)　 ·　 [Open the lantern studio / 提燈實作](https://jeffery60201-sys.github.io/hovlem-agent-os/studio/)　 ·　 [五項技能測試](https://github.com/jeffery60201-sys/hovlem-trade-skills/blob/main/VERIFICATION.md)
 
 <br clear="right">
 
@@ -30,7 +30,9 @@ A fictional buyer wants two LEDs in each of 1,200 lanterns. One factory has repl
 
 ## Source and walkthroughs
 
-- [HOVLEM Agent OS](https://github.com/jeffery60201-sys/hovlem-agent-os) · [中文](https://github.com/jeffery60201-sys/hovlem-agent-os/blob/main/README.zh-TW.md) · [Local workbench](https://github.com/jeffery60201-sys/hovlem-agent-os/tree/main/workbench) · [Original quote exercise](https://jeffery60201-sys.github.io/hovlem-agent-os/case/#3-3)
+- [HOVLEM Trade Skills](https://github.com/jeffery60201-sys/hovlem-trade-skills) · [中文操作指南](https://github.com/jeffery60201-sys/hovlem-trade-skills/blob/main/README.zh-TW.md) · [Tests and limits](https://github.com/jeffery60201-sys/hovlem-trade-skills/blob/main/VERIFICATION.md)
+  Review a buyer email, draft a factory RFQ, compare margins, match shipment documents and evaluate a saved AI trial.
+- [HOVLEM Agent OS](https://github.com/jeffery60201-sys/hovlem-agent-os) · [測試與限制](https://github.com/jeffery60201-sys/hovlem-agent-os/blob/main/VERIFICATION.md) · [中文](https://github.com/jeffery60201-sys/hovlem-agent-os/blob/main/README.zh-TW.md) · [Local workbench](https://github.com/jeffery60201-sys/hovlem-agent-os/tree/main/workbench) · [Original quote exercise](https://jeffery60201-sys.github.io/hovlem-agent-os/case/#3-3)
 - [HOVLEM Plush Lab](https://github.com/jeffery60201-sys/hovlem-plush-lab) · [中文](https://github.com/jeffery60201-sys/hovlem-plush-lab/blob/main/README.zh-TW.md)
 
 The public exercises use synthetic transactions and an original AI-generated lantern concept. Retail references link to public listings. All decisions stay in the demo. No customer results or production savings are claimed.
