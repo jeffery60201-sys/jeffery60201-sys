@@ -20,6 +20,7 @@ I worked with U.S. buyers and factories on seasonal products, from the first bri
 
 | Explore by role | Try a decision | Source |
 | --- | --- | --- |
+| Factory visits · 工廠訪查 | [Track a late retest and verify corrective action](https://jeffery60201-sys.github.io/hovlem-agent-os/visit/?lang=en) · [中文試用](https://jeffery60201-sys.github.io/hovlem-agent-os/visit/) | [Local AI & tests](https://github.com/jeffery60201-sys/hovlem-agent-os/tree/main/visit) |
 | International sales · 海外業務 | [Screen a distributor and review an English pitch](https://jeffery60201-sys.github.io/hovlem-agent-os/studio/#sales) | [Agent OS](https://github.com/jeffery60201-sys/hovlem-agent-os) |
 | Applied AI · AI 導入 | [Compare two buyer emails and investigate a missed condition](https://jeffery60201-sys.github.io/hovlem-trade-skills/) | [Trade Skills](https://github.com/jeffery60201-sys/hovlem-trade-skills) |
 | Product development · 商品開發 | [Check a plush mechanism for cost and fit](https://jeffery60201-sys.github.io/hovlem-plush-lab/?v=301#factory) | [Plush Lab](https://github.com/jeffery60201-sys/hovlem-plush-lab) |
