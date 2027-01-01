@@ -1,28 +1,38 @@
-[![Trade and manufacturing · Product development and workflow automation](https://raw.githubusercontent.com/jeffery60201-sys/hovlem-agent-os/main/art/profile.svg)](https://jeffery60201-sys.github.io/hovlem-agent-os/demo/)
+<img align="right" width="225" alt="Harbor No. 12 · AI concept rendering" src="https://raw.githubusercontent.com/jeffery60201-sys/hovlem-agent-os/main/studio/brass.jpg">
 
-# I build tools for trade and manufacturing teams
+# Jerry Chang
 
-I worked on seasonal products for the U.S. market, coordinating samples, revisions and quotes with suppliers. I build tools to help people catch errors before they commit to a price or release an order.
+**International Business · Product Development**  
+**Applied AI · Supply Chain Automation**
 
-我做過美國線季節性商品開發，現在把跟工廠核價、追樣和接單時遇到的問題，做成能直接操作的工具。
+I worked on seasonal merchandise for the U.S. market, turning buyer briefs into design directions, coordinating samples and discussing revisions with factories. In Australia I also worked in receiving, order picking and driver dispatch for an importer.
 
-## [Try PO-782 · 總數都是 500 件，為什麼不能接單？ ↗](https://jeffery60201-sys.github.io/hovlem-agent-os/demo/)
+我做過美國線商品開發，也在澳洲進口商參與倉儲與調度。我把這些交接經驗做成可以親手操作的案例，從買手選款一路追到採購、驗貨與交付。
 
-Two parts are mixed up. The quantity still adds up to 500, but the draft costs $6 more. Fix the order, switch reviewers and send it to a simulated ERP twice. Does stock change twice?
+[**Open the lantern studio / 提燈實作**](https://jeffery60201-sys.github.io/hovlem-agent-os/studio/)　 ·　 [測試與限制](https://github.com/jeffery60201-sys/hovlem-agent-os/blob/main/VERIFICATION.md)
 
-**[免安裝體驗](https://jeffery60201-sys.github.io/hovlem-agent-os/demo/)**　·　[驗收方式與測試情境](https://github.com/jeffery60201-sys/hovlem-agent-os/tree/main/demo)　·　[中文作品說明](https://github.com/jeffery60201-sys/hovlem-agent-os/blob/main/README.zh-TW.md)
+<br clear="right">
 
-## More decisions to try
+## Which quote can you still use?
 
-| Interactive case | What to check |
+A fictional buyer wants two LEDs in each of 1,200 lanterns. One factory has replied. Two older prices are still visible. [Compare the revisions](https://jeffery60201-sys.github.io/hovlem-agent-os/studio/#review) and see which offers count before you approve a purchase order.
+
+買手將單燈改為雙燈，最便宜的舊價還能用嗎？先選「收到第一家 B 版」，再選「收到全部 B 版」，比較交期、最低訂購量與到倉成本。
+
+| Explore by role / 職能 | Try this / 可操作案例 |
 | --- | --- |
-| [Drawing revision · 工程改版](https://jeffery60201-sys.github.io/hovlem-agent-os/industrial/#1-2) | A hole gets wider and the tolerance tightens. Can sourcing reuse the last price? |
-| [Inspection · 尺寸品檢](https://jeffery60201-sys.github.io/hovlem-agent-os/industrial/#2-2) | Enter 12.05 mm, then 12.0501 mm. See why rounding before inspection matters. |
-| [Revised RFQ · 外貿報價](https://jeffery60201-sys.github.io/hovlem-agent-os/case/#3-3) | A buyer changes the LED count on 1,200 lanterns. Compare [one revised quote](https://jeffery60201-sys.github.io/hovlem-agent-os/case/#3-3) with [all three](https://jeffery60201-sys.github.io/hovlem-agent-os/case/#4-3) at the same deadline. |
-| [Plush Lab · 動態絨毛開發](https://github.com/jeffery60201-sys/hovlem-plush-lab) | Explore how a plush concept translates into a product discussion with a factory. |
+| International sales · 海外業務 | [Screen a distributor, draft an email and export a lead](https://jeffery60201-sys.github.io/hovlem-agent-os/studio/#sales) · 看代理資格與下一步 |
+| Product development · 商品開發 | [Compare three retail references](https://jeffery60201-sys.github.io/hovlem-agent-os/studio/#evidence) · 把公開資料轉成規格與打樣要求 |
+| Applied AI · AI 導入 | [Investigate a missed answer](https://jeffery60201-sys.github.io/hovlem-agent-os/eval/) · 從來源段落檢查同義詞漏答 |
+| Operations · 供應鏈 | [Correct a PO and retry the ERP sync](https://jeffery60201-sys.github.io/hovlem-agent-os/demo/) · 確認重送不會重扣庫存 |
+| Manufacturing · 製造 | [Check a drawing revision](https://jeffery60201-sys.github.io/hovlem-agent-os/industrial/#1-2) · 比較公差與舊報價 |
+| Supplier development · 供應商協作 | [Review a plush prototype](https://jeffery60201-sys.github.io/hovlem-plush-lab/?v=301#factory) · 調整條件後重新覆核 |
 
-## Local workbench
+## Source and walkthroughs
 
-[Source and setup](https://github.com/jeffery60201-sys/hovlem-agent-os/tree/main/workbench) · [Sample PDF](https://github.com/jeffery60201-sys/hovlem-agent-os/blob/main/workbench/ocr/sample-po.pdf) · [Integration tests](https://github.com/jeffery60201-sys/hovlem-agent-os/blob/main/workbench/server.test.js) · [Download ZIP](https://github.com/jeffery60201-sys/hovlem-agent-os/archive/refs/heads/main.zip)
+- [HOVLEM Agent OS](https://github.com/jeffery60201-sys/hovlem-agent-os) · [中文](https://github.com/jeffery60201-sys/hovlem-agent-os/blob/main/README.zh-TW.md) · [Local workbench](https://github.com/jeffery60201-sys/hovlem-agent-os/tree/main/workbench) · [Original quote exercise](https://jeffery60201-sys.github.io/hovlem-agent-os/case/#3-3)
+- [HOVLEM Plush Lab](https://github.com/jeffery60201-sys/hovlem-plush-lab) · [中文](https://github.com/jeffery60201-sys/hovlem-plush-lab/blob/main/README.zh-TW.md)
 
-The browser walkthroughs use fictional records and simulated roles in Traditional Chinese. The local edition adds PDF recognition, separate users, SQLite and an HTTP ERP simulator. The sample workflow requires Node.js 24 or later and no paid API.
+The public exercises use synthetic transactions and an original AI-generated lantern concept. Retail references link to public listings. All decisions stay in the demo. No customer results or production savings are claimed.
+
+公開作品中的買家、工廠、交易及效益皆為模擬，無任職公司內部資料。不會對外寄信、採購或付款。
