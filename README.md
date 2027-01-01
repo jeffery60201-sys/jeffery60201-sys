@@ -12,6 +12,8 @@ I worked with U.S. buyers and factories on seasonal merchandise, from product br
 - [AI adoption · AI 導入](https://jeffery60201-sys.github.io/hovlem-trade-skills/) — Compare two buyer requests, then catch a wrong decision.
 - [Product development · 商品開發](https://jeffery60201-sys.github.io/hovlem-plush-lab/?v=301#factory) — Check the cost and fit of a plush mechanism.
 
+**[Run the five-agent trade team · 五個外貿 Agent 接力](https://jeffery60201-sys.github.io/hovlem-agent-os/team/)**　Compare two quotes and decide whether to release a shipment. 試試「短收 12 件」，看物流如何排除重複入庫。[How it works · 程式與測試](https://github.com/jeffery60201-sys/hovlem-agent-os/tree/main/team)
+
 I defined the business rules and acceptance scenarios from my trade experience. The demos use fictional transactions. The email walkthrough replays saved AI responses and uses local rules for edits.
 
 [Tests and limitations](https://github.com/jeffery60201-sys/hovlem-trade-skills/blob/main/VERIFICATION.md) · [All trade workflows](https://github.com/jeffery60201-sys/hovlem-agent-os)
