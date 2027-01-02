@@ -2,6 +2,8 @@
 
 # Jerry Chang
 
+[![Agent OS](https://github.com/jeffery60201-sys/hovlem-agent-os/actions/workflows/public-health.yml/badge.svg?branch=main)](https://github.com/jeffery60201-sys/hovlem-agent-os/actions/workflows/public-health.yml) [![Voice and field tests](https://github.com/jeffery60201-sys/hovlem-agent-os/actions/workflows/visit-p0.yml/badge.svg?branch=main)](https://github.com/jeffery60201-sys/hovlem-agent-os/actions/workflows/visit-p0.yml) [![Plush Lab](https://github.com/jeffery60201-sys/hovlem-plush-lab/actions/workflows/public-health.yml/badge.svg?branch=main)](https://github.com/jeffery60201-sys/hovlem-plush-lab/actions/workflows/public-health.yml) [![Trade Skills](https://github.com/jeffery60201-sys/hovlem-trade-skills/actions/workflows/public-health.yml/badge.svg?branch=main)](https://github.com/jeffery60201-sys/hovlem-trade-skills/actions/workflows/public-health.yml) [![Portfolio](https://github.com/jeffery60201-sys/jeffery60201-sys/actions/workflows/public-health.yml/badge.svg?branch=main)](https://github.com/jeffery60201-sys/jeffery60201-sys/actions/workflows/public-health.yml)
+
 **U.S. seasonal merchandise · International trade · Applied AI**
 
 I worked with U.S. buyers and factories on seasonal products, from the first brief to samples and quotes. I now use AI-assisted development to turn trade decisions into tools people can test.
