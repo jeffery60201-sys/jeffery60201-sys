@@ -1,4 +1,4 @@
-name: Public health
+name: Portfolio health
 on:
   push:
   pull_request:
